@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<volunteers.xml>
+  <Volunteer>
+    <Id>222279303</Id>
+    <Name>David Rosen</Name>
+    <Phone>0501234567</Phone>
+    <Email>david@example.com</Email>
+    <Role>Manager</Role>
+    <IsActive>true</IsActive>
+    <DistanceKind>Aerial</DistanceKind>
+    <Address>Jerusalem</Address>
+    <Latitude>31.565883419924663</Latitude>
+    <Longitude>35.92122543008916</Longitude>
+    <Password />
+    <MaxDistance>10</MaxDistance>
+  </Volunteer>
+  <Volunteer>
+    <Id>377264649</Id>
+    <Name>Yael Cohen</Name>
+    <Phone>0527654321</Phone>
+    <Email>yael@example.com</Email>
+    <Role>Regular</Role>
+    <IsActive>false</IsActive>
+    <DistanceKind>Ground</DistanceKind>
+    <Address>Tel Aviv</Address>
+    <Latitude />
+    <Longitude />
+    <Password />
+    <MaxDistance />
+  </Volunteer>
+  <Volunteer>
+    <Id>209566284</Id>
+    <Name>Moshe Levi</Name>
+    <Phone>0549876543</Phone>
+    <Email>moshe@example.com</Email>
+    <Role>Regular</Role>
+    <IsActive>true</IsActive>
+    <DistanceKind>Aerial</DistanceKind>
+    <Address>Haifa</Address>
+    <Latitude>31.412510977785075</Latitude>
+    <Longitude>34.958314405124376</Longitude>
+    <Password />
+    <MaxDistance>8</MaxDistance>
+  </Volunteer>
+  <Volunteer>
+    <Id>371217721</Id>
+    <Name>Shiran Bar</Name>
+    <Phone>0531237894</Phone>
+    <Email>shiran@example.com</Email>
+    <Role>Regular</Role>
+    <IsActive>false</IsActive>
+    <DistanceKind>Ground</DistanceKind>
+    <Address>Beer Sheva</Address>
+    <Latitude />
+    <Longitude />
+    <Password />
+    <MaxDistance />
+  </Volunteer>
+  <Volunteer>
+    <Id>310332958</Id>
+    <Name>Noa Amar</Name>
+    <Phone>0505678910</Phone>
+    <Email>noa@example.com</Email>
+    <Role>Regular</Role>
+    <IsActive>true</IsActive>
+    <DistanceKind>Aerial</DistanceKind>
+    <Address>Ashdod</Address>
+    <Latitude>32.76802966633927</Latitude>
+    <Longitude>35.95921609260251</Longitude>
+    <Password />
+    <MaxDistance>22</MaxDistance>
+  </Volunteer>
+  <Volunteer>
+    <Id>282061183</Id>
+    <Name>Lior Avraham</Name>
+    <Phone>0523456789</Phone>
+    <Email>lior@example.com</Email>
+    <Role>Manager</Role>
+    <IsActive>false</IsActive>
+    <DistanceKind>Ground</DistanceKind>
+    <Address>Netanya</Address>
+    <Latitude />
+    <Longitude />
+    <Password />
+    <MaxDistance />
+  </Volunteer>
+</volunteers.xml>
