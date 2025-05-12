@@ -69,4 +69,16 @@
     <Longitude>34.29591797401033</Longitude>
     <MaxDistance>17</MaxDistance>
   </Volunteer>
+  <Volunteer>
+    <Id>200000099</Id>
+    <Name>Rivki</Name>
+    <Phone>0500000000</Phone>
+    <Email>volunteer2@example.com</Email>
+    <Role>Manager</Role>
+    <IsActive>true</IsActive>
+    <DistanceKind>Ground</DistanceKind>
+    <Address>sokolov 57, bnei brak, israel</Address>
+    <Password>RRR555</Password>
+    <MaxDistance>20</MaxDistance>
+  </Volunteer>
 </ArrayOfVolunteer>
