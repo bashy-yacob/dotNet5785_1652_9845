@@ -67,6 +67,7 @@ namespace PL
             try
             {
                 var calls = _bl.Call.GetOpenCallsForVolunteer(_volunteerId, null, null);
+
                 OpenCallsList = new ObservableCollection<OpenCallInList>(calls);
             }
             catch (Exception ex)

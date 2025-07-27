@@ -158,7 +158,7 @@ namespace PL.Call
             {
                 var call = s_bl.Call.GetCallDetails(selectedCallInList.CallId);
                 var updateWindow = new CallWindow(call);
-                updateWindow.ShowDialog();
+                updateWindow.Show();
                 RefreshCallList();
             }
         }

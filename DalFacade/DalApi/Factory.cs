@@ -1,34 +1,30 @@
-﻿using System.Reflection;
-
-namespace DalApi;
+﻿namespace DalApi;
 public static class Factory
 {
     public static IDal Get
     {
         get
         {
-            string dalType = DalApi.DalConfig.s_dalName ?? throw new DalConfigException($"DAL name is not extracted from the configuration");
-            DalApi.DalConfig.DalImplementation dal = DalApi.DalConfig.s_dalPackages[dalType] ?? throw new DalConfigException($"Package for {dalType} is not found in packages list in dal-config.xml");
+            string dalType = DalApi.DalConfig.s_dalName
+                ?? throw new DalConfigException($"DAL name is not extracted from the configuration");
 
-            try { System.Reflection.Assembly.Load(dal.Package ?? throw new DalConfigException($"Package {dal.Package} is null")); }
-            catch (Exception ex) { throw new DalConfigException($"Failed to load {dal.Package}.dll package", ex); }
+            DalApi.DalConfig.DalImplementation dal = DalApi.DalConfig.s_dalPackages[dalType]
+                ?? throw new DalConfigException($"Package for {dalType} is not found in packages list in dal-config.xml");
 
-            Type type = Type.GetType($"{dal.Namespace}.{dal.Class}, {dal.Package}") ??
-                throw new DalConfigException($"Class {dal.Namespace}.{dal.Class} was not found in {dal.Package}.dll");
+            try
+            {
+                System.Reflection.Assembly.Load(dal.Package
+                ?? throw new DalConfigException($"Package {dal.Package} is null"));
+            }
 
-            // Type tPerson = type.GetType("MyClassLibrary.Person", "d:/MyClassLibrary.dll");
-            //System.Reflection.PropertyInfo prop=   tPerson.GetProperty("FullName");
+            catch (Exception ex) 
+            { throw new DalConfigException($"Failed to load {dal.Package}.dll package", ex); }
 
-            //PropertyInfo? pi = type.GetProperty("Instance", BindingFlags.Public | BindingFlags.Static);
-            //IDal? myDal = pi?.GetValue(null) as IDal;
+            Type type = Type.GetType($"{dal.Namespace}.{dal.Class}, {dal.Package}") 
+                ?? throw new DalConfigException($"Class {dal.Namespace}.{dal.Class} was not found in {dal.Package}.dll");
 
-            //if (myDal == null)
-            //    throw new DalConfigException($"Class {dal.Class} is not a singleton or wrong property name for Instance");
-            //return myDal;
-
-
-            return type.GetProperty("Instance", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static)?.GetValue(null) as IDal ??
-                throw new DalConfigException($"Class {dal.Class} is not a singleton or wrong property name for Instance");
+            return type.GetProperty("Instance", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static)?.GetValue(null) as IDal
+                ?? throw new DalConfigException($"Class {dal.Class} is not a singleton or wrong property name for Instance");
         }
     }
 }

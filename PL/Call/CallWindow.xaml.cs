@@ -64,8 +64,6 @@ namespace PL
                 Status = callToUpdate.Status,
                 Assignments = callToUpdate.Assignments
             };
-
-            // Set the DataContext to the window instance itself so bindings work.
             DataContext = this;
         }
 
