@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <config>
-  <NextAssignmentId>1056</NextAssignmentId>
-  <NextCallId>1069</NextCallId>
-  <Clock>20/07/2025 11:38:46</Clock>
-  <RiskTimeSpan>02:00:00</RiskTimeSpan>
+  <NextAssignmentId>1042</NextAssignmentId>
+  <NextCallId>1050</NextCallId>
+  <Clock>23/07/2025 16:43:16</Clock>
+  <RiskTimeSpan>1.09:20:00</RiskTimeSpan>
   <TreatmentTime>02:00:00</TreatmentTime>
 </config>
