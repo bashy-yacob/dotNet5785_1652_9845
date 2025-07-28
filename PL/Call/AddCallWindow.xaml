@@ -26,7 +26,6 @@
                 <RowDefinition Height="Auto"/>
             </Grid.RowDefinitions>
 
-            <!-- Address Section -->
             <StackPanel Grid.Row="0" Margin="0,0,0,15">
                 <TextBlock Text="Address" 
                          Foreground="{StaticResource TextSecondaryBrush}"
@@ -36,7 +35,6 @@
                         Height="32"/>
             </StackPanel>
 
-            <!-- Description Section -->
             <StackPanel Grid.Row="1" Margin="0,0,0,15">
                 <TextBlock Text="Description" 
                          Foreground="{StaticResource TextSecondaryBrush}"
@@ -49,7 +47,6 @@
                         VerticalScrollBarVisibility="Auto"/>
             </StackPanel>
 
-            <!-- Call Type Section -->
             <StackPanel Grid.Row="2" Margin="0,0,0,15">
                 <TextBlock Text="Call Type" 
                          Foreground="{StaticResource TextSecondaryBrush}"
@@ -60,7 +57,6 @@
                          Height="32"/>
             </StackPanel>
 
-            <!-- Max Finish Time Section -->
             <StackPanel Grid.Row="3" Margin="0,0,0,15">
                 <TextBlock Text="Max Finish Time" 
                          Foreground="{StaticResource TextSecondaryBrush}"
@@ -83,7 +79,6 @@
                 </Grid>
             </StackPanel>
 
-            <!-- Add Button -->
             <Button Grid.Row="6"
                     Content="Add Call"
                     Click="btnAdd_Click"

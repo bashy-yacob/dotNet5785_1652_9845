@@ -11,16 +11,18 @@ using System.Windows.Threading;
 namespace PL
 {
     /// <summary>
-    /// Interaction logic for CallWindow.xaml
-    /// This is a "Code-Behind" implementation, without ICommand.
-    /// NOTE: This approach violates the project requirements mentioned in the prompt.
+    /// Interaction logic for CallWindow.xaml.
+    /// Implements INotifyPropertyChanged for data binding.
+    /// Handles real-time updates of call details and status.
     /// </summary>
     public partial class CallWindow : Window, INotifyPropertyChanged
     {
-        private readonly BlApi.IBl _bl = Factory.Get();
-
+        private readonly IBl _bl = Factory.Get();
 
         private BO.Call _currentCall = new();
+        /// <summary>
+        /// The call currently displayed and edited in the window.
+        /// </summary>
         public BO.Call CurrentCall
         {
             get => _currentCall;
@@ -28,31 +30,39 @@ namespace PL
             {
                 _currentCall = value;
                 OnPropertyChanged();
-                // After the call is updated, we need to re-evaluate if the button should be enabled.
                 OnPropertyChanged(nameof(IsUpdateButtonEnabled));
+                OnPropertyChanged(nameof(CurrentCall.Status));
+                OnPropertyChanged(nameof(CurrentCall.Assignments));
             }
         }
 
-        // This new property will control the button's IsEnabled state.
+        /// <summary>
+        /// Determines if the update button should be enabled based on the call status.
+        /// </summary>
         public bool IsUpdateButtonEnabled
         {
             get
             {
                 if (CurrentCall == null) return false;
-                // The logic that determines if the button should be active.
                 return CurrentCall.Status != CallStatus.Closed && CurrentCall.Status != CallStatus.Expired;
             }
         }
 
+        /// <summary>
+        /// List of available call types for selection.
+        /// </summary>
         public IEnumerable<CallType> CallTypes { get; } = Enum.GetValues(typeof(CallType)).Cast<CallType>();
 
         public event PropertyChangedEventHandler? PropertyChanged;
 
+        /// <summary>
+        /// Initializes the window with the call to update.
+        /// </summary>
+        /// <param name="callToUpdate">The call to display and edit.</param>
         public CallWindow(BO.Call callToUpdate)
         {
             InitializeComponent();
-            //_bl = bl;
-            CurrentCall = new BO.Call // Use the property to trigger the initial check for the button
+            CurrentCall = new BO.Call
             {
                 Id = callToUpdate.Id,
                 CallType = callToUpdate.CallType,
@@ -69,8 +79,7 @@ namespace PL
         }
 
         /// <summary>
-        /// This is the event handler for the update button's Click event.
-        /// It contains all the update logic.
+        /// Handles the update button click event and updates the call.
         /// </summary>
         private void UpdateButton_Click(object sender, RoutedEventArgs e)
         {
@@ -82,31 +91,38 @@ namespace PL
                     return;
                 }
 
-                // Send the update request to the Business Logic layer
                 _bl.Call.UpdateCall(CurrentCall);
 
                 MessageBox.Show("הקריאה עודכנה בהצלחה!", "עדכון הושלם", MessageBoxButton.OK, MessageBoxImage.Information);
 
-                // Close the window on successful update
                 this.Close();
             }
-            catch (Exception ex) // Catching exceptions from BL
+            catch (Exception ex)
             {
                 MessageBox.Show($"אירעה שגיאה בעת עדכון הקריאה:\n{ex.Message}", "שגיאה", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
+        /// <summary>
+        /// Raises the PropertyChanged event for data binding.
+        /// </summary>
         protected void OnPropertyChanged([CallerMemberName] string? propertyName = null)
         {
             PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
         }
 
+        /// <summary>
+        /// Registers observers for clock and configuration changes when the window loads.
+        /// </summary>
         private void Window_Loaded(object sender, RoutedEventArgs e)
         {
             _bl.Admin.AddClockObserver(ClockChanged);
             _bl.Admin.AddConfigObserver(ClockChanged);
         }
 
+        /// <summary>
+        /// Unregisters observers when the window is closed.
+        /// </summary>
         private void Window_Closed(object sender, EventArgs e)
         {
             _bl.Admin.RemoveClockObserver(ClockChanged);
@@ -114,16 +130,19 @@ namespace PL
         }
 
         private volatile DispatcherOperation? _refreshOp = null;
+
+        /// <summary>
+        /// Refreshes the call details when the clock or configuration changes.
+        /// </summary>
         private void ClockChanged()
         {
             if (_refreshOp is null || _refreshOp.Status == DispatcherOperationStatus.Completed)
             {
                 _refreshOp = Dispatcher.BeginInvoke(() =>
                 {
-                    CurrentCall = _bl.Call.GetCallDetails(CurrentCall.Id); // ריענון נתוני הקריאה
+                    CurrentCall = _bl.Call.GetCallDetails(CurrentCall.Id);
                 });
             }
         }
-
     }
 }
