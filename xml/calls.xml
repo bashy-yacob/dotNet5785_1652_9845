@@ -6,9 +6,9 @@
     <FullAddress>10 King David St, Jerusalem</FullAddress>
     <Latitude>31.7767</Latitude>
     <Longitude>35.2296</Longitude>
-    <OpenTime>2025-07-18T16:37:41</OpenTime>
+    <OpenTime>2025-07-18T16:57:10</OpenTime>
     <Description>בעיה טכנית במכשיר רפואי</Description>
-    <MaxCallTime>2025-07-18T17:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-18T17:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1001</Id>
@@ -16,9 +16,9 @@
     <FullAddress>48 Allenby St, Tel Aviv</FullAddress>
     <Latitude>32.0635</Latitude>
     <Longitude>34.7717</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>הבאת חבילת מצרכים</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1002</Id>
@@ -26,9 +26,9 @@
     <FullAddress>1 Herzl St, Ashdod</FullAddress>
     <Latitude>31.8032</Latitude>
     <Longitude>34.6553</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>בדיקת מצב רפואי כללי</Description>
-    <MaxCallTime>2025-07-28T16:54:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:14:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1003</Id>
@@ -36,9 +36,9 @@
     <FullAddress>40 HaNassi Blvd, Haifa</FullAddress>
     <Latitude>32.794</Latitude>
     <Longitude>34.9896</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>תחושת לחץ בחזה</Description>
-    <MaxCallTime>2025-07-29T01:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-29T01:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1004</Id>
@@ -46,9 +46,9 @@
     <FullAddress>31 Rager Blvd, Beer Sheva</FullAddress>
     <Latitude>31.2518</Latitude>
     <Longitude>34.7913</Longitude>
-    <OpenTime>2025-07-22T16:37:41</OpenTime>
+    <OpenTime>2025-07-22T16:57:10</OpenTime>
     <Description>עזרה בהעברת חפצים</Description>
-    <MaxCallTime>2025-07-22T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-22T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1005</Id>
@@ -56,9 +56,9 @@
     <FullAddress>8 HaRav Kook St, Netanya</FullAddress>
     <Latitude>32.3282</Latitude>
     <Longitude>34.856</Longitude>
-    <OpenTime>2025-07-28T06:37:41</OpenTime>
+    <OpenTime>2025-07-28T06:57:10</OpenTime>
     <Description>החלפת סוללה במערכת התראה</Description>
-    <MaxCallTime>2025-07-28T08:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T08:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1006</Id>
@@ -66,9 +66,9 @@
     <FullAddress>2 Weizmann St, Rehovot</FullAddress>
     <Latitude>31.8936</Latitude>
     <Longitude>34.8113</Longitude>
-    <OpenTime>2025-07-12T16:37:41</OpenTime>
+    <OpenTime>2025-07-12T16:57:10</OpenTime>
     <Description>העברת ארוחה חמה</Description>
-    <MaxCallTime>2025-07-12T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-12T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1007</Id>
@@ -76,9 +76,9 @@
     <FullAddress>HaPalmach 2, Tiberias</FullAddress>
     <Latitude>32.7922</Latitude>
     <Longitude>35.5315</Longitude>
-    <OpenTime>2025-07-28T13:37:41</OpenTime>
+    <OpenTime>2025-07-28T13:57:10</OpenTime>
     <Description>ליווי לבדיקה דחופה</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1008</Id>
@@ -86,9 +86,9 @@
     <FullAddress>Herzl Blvd 1, Holon</FullAddress>
     <Latitude>32.0144</Latitude>
     <Longitude>34.7744</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>נפילה בבית</Description>
-    <MaxCallTime>2025-07-28T17:00:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:20:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1009</Id>
@@ -96,9 +96,9 @@
     <FullAddress>4 Jabotinsky St, Bnei Brak</FullAddress>
     <Latitude>32.0881</Latitude>
     <Longitude>34.8396</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>סיוע במילוי טפסים</Description>
-    <MaxCallTime>2025-07-28T23:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T23:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1010</Id>
@@ -106,9 +106,9 @@
     <FullAddress>Rabin Square, Tel Aviv</FullAddress>
     <Latitude>32.0809</Latitude>
     <Longitude>34.7806</Longitude>
-    <OpenTime>2025-07-26T16:37:41</OpenTime>
+    <OpenTime>2025-07-26T16:57:10</OpenTime>
     <Description>תיקון תקשורת בלחצן מצוקה</Description>
-    <MaxCallTime>2025-07-26T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-26T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1011</Id>
@@ -116,9 +116,9 @@
     <FullAddress>Yefet St 190, Jaffa</FullAddress>
     <Latitude>32.0495</Latitude>
     <Longitude>34.7516</Longitude>
-    <OpenTime>2025-07-28T00:37:41</OpenTime>
+    <OpenTime>2025-07-28T00:57:10</OpenTime>
     <Description>סיוע בקניות בסופר</Description>
-    <MaxCallTime>2025-07-28T02:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T02:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1012</Id>
@@ -126,9 +126,9 @@
     <FullAddress>Ben Gurion Blvd 1, Bat Yam</FullAddress>
     <Latitude>32.0226</Latitude>
     <Longitude>34.7458</Longitude>
-    <OpenTime>2025-07-06T16:37:41</OpenTime>
+    <OpenTime>2025-07-06T16:57:10</OpenTime>
     <Description>סיוע בקבלת תרופות</Description>
-    <MaxCallTime>2025-07-06T17:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-06T17:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1013</Id>
@@ -136,9 +136,9 @@
     <FullAddress>Dizengoff St 50, Tel Aviv</FullAddress>
     <Latitude>32.0771</Latitude>
     <Longitude>34.7744</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>דיווח על קוצר נשימה</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1014</Id>
@@ -146,9 +146,19 @@
     <FullAddress>Givat Shaul, Jerusalem</FullAddress>
     <Latitude>31.7934</Latitude>
     <Longitude>35.1814</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>ליווי לסידורים</Description>
-    <MaxCallTime>2025-07-28T17:06:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:26:10</MaxCallTime>
+  </Call>
+  <Call>
+    <Id>1015</Id>
+    <CallType>Technical</CallType>
+    <FullAddress>Golda Meir Blvd, Haifa</FullAddress>
+    <Latitude>32.7993</Latitude>
+    <Longitude>35.0153</Longitude>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
+    <Description>התקנת ציוד חדש</Description>
+    <MaxCallTime>2025-07-29T01:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1016</Id>
@@ -156,9 +166,9 @@
     <FullAddress>Beit HaRishonim, Rishon Lezion</FullAddress>
     <Latitude>31.9638</Latitude>
     <Longitude>34.8038</Longitude>
-    <OpenTime>2025-07-25T16:37:41</OpenTime>
+    <OpenTime>2025-07-25T16:57:10</OpenTime>
     <Description>חלוקת מזון לקשישים</Description>
-    <MaxCallTime>2025-07-25T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-25T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1017</Id>
@@ -166,9 +176,9 @@
     <FullAddress>HaHistadrut 2, Hadera</FullAddress>
     <Latitude>32.437</Latitude>
     <Longitude>34.9196</Longitude>
-    <OpenTime>2025-07-27T18:37:41</OpenTime>
+    <OpenTime>2025-07-27T18:57:10</OpenTime>
     <Description>הובלת חולה לקופת חולים</Description>
-    <MaxCallTime>2025-07-27T20:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-27T20:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1018</Id>
@@ -176,9 +186,9 @@
     <FullAddress>HaPalmach St 5, Safed</FullAddress>
     <Latitude>32.9646</Latitude>
     <Longitude>35.4962</Longitude>
-    <OpenTime>2025-06-30T16:37:41</OpenTime>
+    <OpenTime>2025-06-30T16:57:10</OpenTime>
     <Description>תאונה קלה בקרבת הבית</Description>
-    <MaxCallTime>2025-06-30T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-06-30T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1019</Id>
@@ -186,9 +196,9 @@
     <FullAddress>Keren HaYesod 12, Eilat</FullAddress>
     <Latitude>29.5581</Latitude>
     <Longitude>34.9482</Longitude>
-    <OpenTime>2025-07-28T11:37:41</OpenTime>
+    <OpenTime>2025-07-28T11:57:10</OpenTime>
     <Description>אירוח חברה לקשיש בודד</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1020</Id>
@@ -196,9 +206,9 @@
     <FullAddress>17 Arlozorov St, Ramat Gan</FullAddress>
     <Latitude>32.0853</Latitude>
     <Longitude>34.8058</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>בעיה טכנית במכשיר רפואי</Description>
-    <MaxCallTime>2025-07-28T17:12:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:32:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1021</Id>
@@ -206,9 +216,9 @@
     <FullAddress>25 Bialik St, Petah Tikva</FullAddress>
     <Latitude>32.0911</Latitude>
     <Longitude>34.8856</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>הבאת חבילת מצרכים</Description>
-    <MaxCallTime>2025-07-28T23:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T23:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1022</Id>
@@ -216,9 +226,9 @@
     <FullAddress>3 Hahagana St, Ashkelon</FullAddress>
     <Latitude>31.6661</Latitude>
     <Longitude>34.5772</Longitude>
-    <OpenTime>2025-07-24T16:37:41</OpenTime>
+    <OpenTime>2025-07-24T16:57:10</OpenTime>
     <Description>בדיקת מצב רפואי כללי</Description>
-    <MaxCallTime>2025-07-24T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-24T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1023</Id>
@@ -226,9 +236,9 @@
     <FullAddress>7 Tchernikhovski St, Kfar Saba</FullAddress>
     <Latitude>32.1798</Latitude>
     <Longitude>34.9042</Longitude>
-    <OpenTime>2025-07-28T06:37:41</OpenTime>
+    <OpenTime>2025-07-28T06:57:10</OpenTime>
     <Description>תחושת לחץ בחזה</Description>
-    <MaxCallTime>2025-07-28T08:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T08:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1024</Id>
@@ -236,9 +246,9 @@
     <FullAddress>11 Ha'atzmaut Square, Afula</FullAddress>
     <Latitude>32.6109</Latitude>
     <Longitude>35.2903</Longitude>
-    <OpenTime>2025-06-24T16:37:41</OpenTime>
+    <OpenTime>2025-06-24T16:57:10</OpenTime>
     <Description>עזרה בהעברת חפצים</Description>
-    <MaxCallTime>2025-06-24T17:37:41</MaxCallTime>
+    <MaxCallTime>2025-06-24T17:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1025</Id>
@@ -246,9 +256,9 @@
     <FullAddress>5 Rothschild St, Kiryat Ono</FullAddress>
     <Latitude>32.0594</Latitude>
     <Longitude>34.8524</Longitude>
-    <OpenTime>2025-07-28T15:37:41</OpenTime>
+    <OpenTime>2025-07-28T15:57:10</OpenTime>
     <Description>החלפת סוללה במערכת התראה</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1026</Id>
@@ -256,9 +266,9 @@
     <FullAddress>14 Herzl St, Nahariya</FullAddress>
     <Latitude>33.0069</Latitude>
     <Longitude>35.0931</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>העברת ארוחה חמה</Description>
-    <MaxCallTime>2025-07-28T17:18:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:38:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1027</Id>
@@ -266,9 +276,9 @@
     <FullAddress>9 Kook St, Lod</FullAddress>
     <Latitude>31.9515</Latitude>
     <Longitude>34.8963</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>ליווי לבדיקה דחופה</Description>
-    <MaxCallTime>2025-07-29T01:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-29T01:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1028</Id>
@@ -276,9 +286,9 @@
     <FullAddress>22 HaNevi'im St, Ramla</FullAddress>
     <Latitude>31.9273</Latitude>
     <Longitude>34.8697</Longitude>
-    <OpenTime>2025-07-23T16:37:41</OpenTime>
+    <OpenTime>2025-07-23T16:57:10</OpenTime>
     <Description>נפילה בבית</Description>
-    <MaxCallTime>2025-07-23T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-23T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1029</Id>
@@ -286,9 +296,9 @@
     <FullAddress>6 Sokolov St, Hod HaSharon</FullAddress>
     <Latitude>32.1528</Latitude>
     <Longitude>34.8878</Longitude>
-    <OpenTime>2025-07-28T00:37:41</OpenTime>
+    <OpenTime>2025-07-28T00:57:10</OpenTime>
     <Description>סיוע במילוי טפסים</Description>
-    <MaxCallTime>2025-07-28T02:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T02:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1030</Id>
@@ -296,9 +306,9 @@
     <FullAddress>18 Ben Yehuda St, Jerusalem</FullAddress>
     <Latitude>31.782</Latitude>
     <Longitude>35.2185</Longitude>
-    <OpenTime>2025-07-18T16:37:41</OpenTime>
+    <OpenTime>2025-07-18T16:57:10</OpenTime>
     <Description>תיקון תקשורת בלחצן מצוקה</Description>
-    <MaxCallTime>2025-07-18T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-18T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1031</Id>
@@ -306,9 +316,9 @@
     <FullAddress>70 Ibn Gabirol St, Tel Aviv</FullAddress>
     <Latitude>32.08</Latitude>
     <Longitude>34.7821</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>סיוע בקניות בסופר</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1032</Id>
@@ -316,9 +326,9 @@
     <FullAddress>12 Menachem Begin Rd, Ramat HaSharon</FullAddress>
     <Latitude>32.1444</Latitude>
     <Longitude>34.8427</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>סיוע בקבלת תרופות</Description>
-    <MaxCallTime>2025-07-28T16:54:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:14:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1033</Id>
@@ -326,9 +336,9 @@
     <FullAddress>33 Derech HaShalom, Givatayim</FullAddress>
     <Latitude>32.0683</Latitude>
     <Longitude>34.8062</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>דיווח על קוצר נשימה</Description>
-    <MaxCallTime>2025-07-28T23:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T23:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1034</Id>
@@ -336,9 +346,9 @@
     <FullAddress>8 HaBanim St, Karmiel</FullAddress>
     <Latitude>32.9123</Latitude>
     <Longitude>35.2936</Longitude>
-    <OpenTime>2025-07-22T16:37:41</OpenTime>
+    <OpenTime>2025-07-22T16:57:10</OpenTime>
     <Description>ליווי לסידורים</Description>
-    <MaxCallTime>2025-07-22T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-22T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1035</Id>
@@ -346,9 +356,9 @@
     <FullAddress>15 Moriah Blvd, Haifa</FullAddress>
     <Latitude>32.7997</Latitude>
     <Longitude>34.9897</Longitude>
-    <OpenTime>2025-07-27T18:37:41</OpenTime>
+    <OpenTime>2025-07-27T18:57:10</OpenTime>
     <Description>התקנת ציוד חדש</Description>
-    <MaxCallTime>2025-07-27T20:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-27T20:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1036</Id>
@@ -356,9 +366,9 @@
     <FullAddress>2 Balfour St, Bat Yam</FullAddress>
     <Latitude>32.0199</Latitude>
     <Longitude>34.7505</Longitude>
-    <OpenTime>2025-07-12T16:37:41</OpenTime>
+    <OpenTime>2025-07-12T16:57:10</OpenTime>
     <Description>חלוקת מזון לקשישים</Description>
-    <MaxCallTime>2025-07-12T17:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-12T17:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1037</Id>
@@ -366,9 +376,9 @@
     <FullAddress>1 Derech Yavne, Rehovot</FullAddress>
     <Latitude>31.8974</Latitude>
     <Longitude>34.8091</Longitude>
-    <OpenTime>2025-07-28T13:37:41</OpenTime>
+    <OpenTime>2025-07-28T13:57:10</OpenTime>
     <Description>הובלת חולה לקופת חולים</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1038</Id>
@@ -376,9 +386,9 @@
     <FullAddress>50 Eli Cohen St, Ashkelon</FullAddress>
     <Latitude>31.6745</Latitude>
     <Longitude>34.5701</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>תאונה קלה בקרבת הבית</Description>
-    <MaxCallTime>2025-07-28T17:00:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:20:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1039</Id>
@@ -386,9 +396,9 @@
     <FullAddress>29 HaMeyasdim St, Zichron Yaakov</FullAddress>
     <Latitude>32.5721</Latitude>
     <Longitude>34.9547</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>אירוח חברה לקשיש בודד</Description>
-    <MaxCallTime>2025-07-29T01:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-29T01:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1040</Id>
@@ -396,9 +406,9 @@
     <FullAddress>4 HaAliya St, Tiberias</FullAddress>
     <Latitude>32.7917</Latitude>
     <Longitude>35.531</Longitude>
-    <OpenTime>2025-07-26T16:37:41</OpenTime>
+    <OpenTime>2025-07-26T16:57:10</OpenTime>
     <Description>בעיה טכנית במכשיר רפואי</Description>
-    <MaxCallTime>2025-07-26T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-26T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1041</Id>
@@ -406,9 +416,9 @@
     <FullAddress>76 HaHistadrut, Holon</FullAddress>
     <Latitude>32.0255</Latitude>
     <Longitude>34.7865</Longitude>
-    <OpenTime>2025-07-28T06:37:41</OpenTime>
+    <OpenTime>2025-07-28T06:57:10</OpenTime>
     <Description>הבאת חבילת מצרכים</Description>
-    <MaxCallTime>2025-07-28T08:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T08:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1042</Id>
@@ -416,9 +426,9 @@
     <FullAddress>23 Trumpeldor St, Beer Sheva</FullAddress>
     <Latitude>31.2464</Latitude>
     <Longitude>34.7934</Longitude>
-    <OpenTime>2025-07-06T16:37:41</OpenTime>
+    <OpenTime>2025-07-06T16:57:10</OpenTime>
     <Description>בדיקת מצב רפואי כללי</Description>
-    <MaxCallTime>2025-07-06T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-06T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1043</Id>
@@ -426,9 +436,9 @@
     <FullAddress>11 Sderot Weizmann, Ness Ziona</FullAddress>
     <Latitude>31.9304</Latitude>
     <Longitude>34.7963</Longitude>
-    <OpenTime>2025-07-28T12:37:41</OpenTime>
+    <OpenTime>2025-07-28T12:57:10</OpenTime>
     <Description>תחושת לחץ בחזה</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1044</Id>
@@ -436,9 +446,9 @@
     <FullAddress>6 Eliyahu Golomb St, Kiryat Ata</FullAddress>
     <Latitude>32.8118</Latitude>
     <Longitude>35.1111</Longitude>
-    <OpenTime>2025-07-28T14:37:41</OpenTime>
+    <OpenTime>2025-07-28T14:57:10</OpenTime>
     <Description>עזרה בהעברת חפצים</Description>
-    <MaxCallTime>2025-07-28T17:06:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T17:26:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1045</Id>
@@ -446,9 +456,9 @@
     <FullAddress>19 HaShikma St, Sderot</FullAddress>
     <Latitude>31.5262</Latitude>
     <Longitude>34.5976</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
+    <OpenTime>2025-07-28T20:57:10</OpenTime>
     <Description>החלפת סוללה במערכת התראה</Description>
-    <MaxCallTime>2025-07-28T23:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T23:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1046</Id>
@@ -456,9 +466,9 @@
     <FullAddress>10 David Remez St, Dimona</FullAddress>
     <Latitude>31.0664</Latitude>
     <Longitude>35.0336</Longitude>
-    <OpenTime>2025-07-25T16:37:41</OpenTime>
+    <OpenTime>2025-07-25T16:57:10</OpenTime>
     <Description>העברת ארוחה חמה</Description>
-    <MaxCallTime>2025-07-25T18:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-25T18:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1047</Id>
@@ -466,9 +476,9 @@
     <FullAddress>3 HaGefen St, Eilat</FullAddress>
     <Latitude>29.5601</Latitude>
     <Longitude>34.9531</Longitude>
-    <OpenTime>2025-07-28T00:37:41</OpenTime>
+    <OpenTime>2025-07-28T00:57:10</OpenTime>
     <Description>ליווי לבדיקה דחופה</Description>
-    <MaxCallTime>2025-07-28T02:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T02:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1048</Id>
@@ -476,9 +486,9 @@
     <FullAddress>27 Katznelson St, Givatayim</FullAddress>
     <Latitude>32.0722</Latitude>
     <Longitude>34.8105</Longitude>
-    <OpenTime>2025-06-30T16:37:41</OpenTime>
+    <OpenTime>2025-06-30T16:57:10</OpenTime>
     <Description>נפילה בבית</Description>
-    <MaxCallTime>2025-06-30T17:37:41</MaxCallTime>
+    <MaxCallTime>2025-06-30T17:57:10</MaxCallTime>
   </Call>
   <Call>
     <Id>1049</Id>
@@ -486,168 +496,8 @@
     <FullAddress>14 Bialik St, Tel Aviv</FullAddress>
     <Latitude>32.0708</Latitude>
     <Longitude>34.7712</Longitude>
-    <OpenTime>2025-07-28T11:37:41</OpenTime>
+    <OpenTime>2025-07-28T11:57:10</OpenTime>
     <Description>סיוע במילוי טפסים</Description>
-    <MaxCallTime>2025-07-28T19:37:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1050</Id>
-    <CallType>Emergency</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.131820901027446</Latitude>
-    <Longitude>34.861179625291726</Longitude>
-    <OpenTime>2025-07-28T16:38:41</OpenTime>
-    <Description>אירוע רפואי</Description>
-    <MaxCallTime>2025-07-28T18:01:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1051</Id>
-    <CallType>Medical</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.1732109420304</Latitude>
-    <Longitude>34.872679289060414</Longitude>
-    <OpenTime>2025-07-28T16:38:41</OpenTime>
-    <Description>תאונת דרכים</Description>
-    <MaxCallTime>2025-07-28T17:18:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1052</Id>
-    <CallType>Other</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.155246550749055</Latitude>
-    <Longitude>34.80855930541754</Longitude>
-    <OpenTime>2025-07-28T16:39:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:23:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1053</Id>
-    <CallType>Other</CallType>
-    <FullAddress>שדרות בן גוריון 10, חיפה</FullAddress>
-    <Latitude>32.165536898335176</Latitude>
-    <Longitude>34.79673223120868</Longitude>
-    <OpenTime>2025-07-28T16:39:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:24:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1054</Id>
-    <CallType>Emergency</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.132536575377</Latitude>
-    <Longitude>34.84890337830695</Longitude>
-    <OpenTime>2025-07-28T16:41:41</OpenTime>
-    <Description>תאונת דרכים</Description>
-    <MaxCallTime>2025-07-28T18:09:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1055</Id>
-    <CallType>None</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.103040670302754</Latitude>
-    <Longitude>34.83724595009603</Longitude>
-    <OpenTime>2025-07-28T16:41:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:13:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1056</Id>
-    <CallType>Technical</CallType>
-    <FullAddress>שדרות בן גוריון 10, חיפה</FullAddress>
-    <Latitude>32.157041965534276</Latitude>
-    <Longitude>34.81004423969746</Longitude>
-    <OpenTime>2025-07-28T16:41:41</OpenTime>
-    <Description>תאונת דרכים</Description>
-    <MaxCallTime>2025-07-28T17:42:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1057</Id>
-    <CallType>Emergency</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.142590505158026</Latitude>
-    <Longitude>34.85233879618514</Longitude>
-    <OpenTime>2025-07-28T16:42:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:17:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1058</Id>
-    <CallType>Medical</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.105061916243116</Latitude>
-    <Longitude>34.877201757072555</Longitude>
-    <OpenTime>2025-07-28T16:42:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:30:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1059</Id>
-    <CallType>Technical</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.11721922925687</Latitude>
-    <Longitude>34.86725797673791</Longitude>
-    <OpenTime>2025-07-28T16:43:41</OpenTime>
-    <Description>אירוע רפואי</Description>
-    <MaxCallTime>2025-07-28T17:22:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1060</Id>
-    <CallType>Emergency</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.13455808276641</Latitude>
-    <Longitude>34.80282485060295</Longitude>
-    <OpenTime>2025-07-28T16:44:41</OpenTime>
-    <Description>תאונת דרכים</Description>
-    <MaxCallTime>2025-07-28T18:00:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1061</Id>
-    <CallType>Emergency</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.16941508600354</Latitude>
-    <Longitude>34.851599924215236</Longitude>
-    <OpenTime>2025-07-28T16:45:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:29:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1062</Id>
-    <CallType>Technical</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.11320049839084</Latitude>
-    <Longitude>34.85746555572472</Longitude>
-    <OpenTime>2025-07-28T16:45:41</OpenTime>
-    <Description>אירוע רפואי</Description>
-    <MaxCallTime>2025-07-28T17:21:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1063</Id>
-    <CallType>Food</CallType>
-    <FullAddress>רחוב יפו 5, ירושלים</FullAddress>
-    <Latitude>32.12749556308516</Latitude>
-    <Longitude>34.844480138269596</Longitude>
-    <OpenTime>2025-07-28T16:46:41</OpenTime>
-    <Description>קריאה לעזרה</Description>
-    <MaxCallTime>2025-07-28T17:33:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1064</Id>
-    <CallType>Food</CallType>
-    <FullAddress>רחוב הרצל 1, תל אביב</FullAddress>
-    <Latitude>32.1781443248681</Latitude>
-    <Longitude>34.81160364181652</Longitude>
-    <OpenTime>2025-07-28T16:50:41</OpenTime>
-    <Description>תאונת דרכים</Description>
-    <MaxCallTime>2025-07-28T18:13:41</MaxCallTime>
-  </Call>
-  <Call>
-    <Id>1015</Id>
-    <CallType>Technical</CallType>
-    <FullAddress>Golda Meir Blvd, Haifa</FullAddress>
-    <Latitude>32.85584</Latitude>
-    <Longitude>35.079065</Longitude>
-    <OpenTime>2025-07-28T20:37:41</OpenTime>
-    <Description>התקנת ציוד חדש!!!</Description>
-    <MaxCallTime>2025-07-29T01:37:41</MaxCallTime>
+    <MaxCallTime>2025-07-28T19:57:10</MaxCallTime>
   </Call>
 </ArrayOfCall>
