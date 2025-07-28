@@ -1,33 +1,42 @@
 ﻿using System;
-// ...existing code...
-// אין צורך בשום שינוי בקוד מאחורי הקלעים (code-behind) כי לא הייתה לוגיקה שמציגה או משנה את הסטטוס במסך ההוספה.
-// ...existing code...
 using System.Windows;
 using BO;
 
 namespace PL.Call
 {
+    /// <summary>
+    /// Interaction logic for AddCallWindow.xaml.
+    /// Handles the creation and validation of a new call.
+    /// </summary>
     public partial class AddCallWindow : Window
     {
         private readonly BlApi.IBl s_bl = BlApi.Factory.Get();
 
-        // תכונת תלות עבור הקריאה להוספה
+        /// <summary>
+        /// Dependency property for the call being added.
+        /// </summary>
         public BO.Call CurrentCall
         {
             get => (BO.Call)GetValue(CurrentCallProperty);
             set => SetValue(CurrentCallProperty, value);
         }
+
+        /// <summary>
+        /// DependencyProperty registration for CurrentCall.
+        /// </summary>
         public static readonly DependencyProperty CurrentCallProperty =
             DependencyProperty.Register(nameof(CurrentCall), typeof(BO.Call), typeof(AddCallWindow), new PropertyMetadata(null));
 
+        /// <summary>
+        /// Initializes a new instance of the AddCallWindow class with default call values.
+        /// </summary>
         public AddCallWindow()
         {
             InitializeComponent();
-            // יצירת אובייקט חדש עם ערכי ברירת מחדל
             CurrentCall = new BO.Call
             {
                 CreationTime = DateTime.Now,
-                Status = CallStatus.Open, // ערך ברירת מחדל בלבד, לא ניתן לעריכה מה-UI
+                Status = CallStatus.Open,
                 CallType = CallType.Other,
                 Address = string.Empty,
                 Description = string.Empty,
@@ -39,9 +48,11 @@ namespace PL.Call
             DataContext = this;
         }
 
+        /// <summary>
+        /// Handles the Add button click event, validates input, and adds the call.
+        /// </summary>
         private void btnAdd_Click(object sender, RoutedEventArgs e)
         {
-            // Format validation
             if (string.IsNullOrWhiteSpace(CurrentCall.Address))
             {
                 MessageBox.Show("Address is required.", "Validation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -54,7 +65,6 @@ namespace PL.Call
                 return;
             }
 
-            // Validate Latitude and Longitude
             if (CurrentCall.Latitude < -90 || CurrentCall.Latitude > 90)
             {
                 MessageBox.Show("Latitude must be between -90 and 90.", "Validation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
@@ -66,7 +76,6 @@ namespace PL.Call
                 return;
             }
 
-            // Validate MaxFinishTime (if entered)
             if (CurrentCall.MaxFinishTime != null)
             {
                 if (CurrentCall.MaxFinishTime <= CurrentCall.CreationTime)
@@ -81,7 +90,6 @@ namespace PL.Call
                 s_bl.Call.AddCall(CurrentCall);
                 MessageBox.Show("Call added successfully.", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
 
-                // Refresh the call list window if it's open
                 foreach (Window window in Application.Current.Windows)
                 {
                     if (window is CallInListWindow callInListWindow)
@@ -104,6 +112,5 @@ namespace PL.Call
                 MessageBox.Show(errorMessage, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
-
     }
 }

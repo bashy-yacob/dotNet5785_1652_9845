@@ -4,8 +4,8 @@
     <Id>1000</Id>
     <VolunteerId>200000000</VolunteerId>
     <CallId>1000</CallId>
-    <StartTreatment>2025-07-13T16:48:16</StartTreatment>
-    <EndTreatment>2025-07-13T17:08:16</EndTreatment>
+    <StartTreatment>2025-07-18T16:42:41</StartTreatment>
+    <EndTreatment>2025-07-18T17:02:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -13,8 +13,8 @@
     <Id>1001</Id>
     <VolunteerId>200000001</VolunteerId>
     <CallId>1004</CallId>
-    <StartTreatment>2025-07-17T16:49:16</StartTreatment>
-    <EndTreatment>2025-07-17T17:10:16</EndTreatment>
+    <StartTreatment>2025-07-22T16:43:41</StartTreatment>
+    <EndTreatment>2025-07-22T17:04:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -22,8 +22,8 @@
     <Id>1002</Id>
     <VolunteerId>200000001</VolunteerId>
     <CallId>1005</CallId>
-    <StartTreatment>2025-07-23T06:49:16</StartTreatment>
-    <EndTreatment>2025-07-23T07:11:16</EndTreatment>
+    <StartTreatment>2025-07-28T06:43:41</StartTreatment>
+    <EndTreatment>2025-07-28T07:05:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -31,8 +31,8 @@
     <Id>1003</Id>
     <VolunteerId>200000002</VolunteerId>
     <CallId>1006</CallId>
-    <StartTreatment>2025-07-07T16:50:16</StartTreatment>
-    <EndTreatment>2025-07-07T17:12:16</EndTreatment>
+    <StartTreatment>2025-07-12T16:44:41</StartTreatment>
+    <EndTreatment>2025-07-12T17:06:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -40,8 +40,8 @@
     <Id>1004</Id>
     <VolunteerId>200000002</VolunteerId>
     <CallId>1010</CallId>
-    <StartTreatment>2025-07-21T16:50:16</StartTreatment>
-    <EndTreatment>2025-07-21T17:13:16</EndTreatment>
+    <StartTreatment>2025-07-26T16:44:41</StartTreatment>
+    <EndTreatment>2025-07-26T17:07:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -49,24 +49,17 @@
     <Id>1005</Id>
     <VolunteerId>200000002</VolunteerId>
     <CallId>1011</CallId>
-    <StartTreatment>2025-07-23T00:50:16</StartTreatment>
-    <EndTreatment>2025-07-23T01:14:16</EndTreatment>
+    <StartTreatment>2025-07-28T00:44:41</StartTreatment>
+    <EndTreatment>2025-07-28T01:08:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1006</Id>
-    <VolunteerId>200000002</VolunteerId>
-    <CallId>1001</CallId>
-    <StartTreatment>2025-07-23T16:26:16</StartTreatment>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1007</Id>
     <VolunteerId>200000003</VolunteerId>
     <CallId>1012</CallId>
-    <StartTreatment>2025-07-01T16:51:16</StartTreatment>
-    <EndTreatment>2025-07-01T17:14:16</EndTreatment>
+    <StartTreatment>2025-07-06T16:45:41</StartTreatment>
+    <EndTreatment>2025-07-06T17:08:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -74,8 +67,8 @@
     <Id>1008</Id>
     <VolunteerId>200000004</VolunteerId>
     <CallId>1016</CallId>
-    <StartTreatment>2025-07-20T16:52:16</StartTreatment>
-    <EndTreatment>2025-07-20T17:16:16</EndTreatment>
+    <StartTreatment>2025-07-25T16:46:41</StartTreatment>
+    <EndTreatment>2025-07-25T17:10:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -83,24 +76,17 @@
     <Id>1009</Id>
     <VolunteerId>200000004</VolunteerId>
     <CallId>1017</CallId>
-    <StartTreatment>2025-07-22T18:52:16</StartTreatment>
-    <EndTreatment>2025-07-22T19:17:16</EndTreatment>
+    <StartTreatment>2025-07-27T18:46:41</StartTreatment>
+    <EndTreatment>2025-07-27T19:11:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1010</Id>
-    <VolunteerId>200000004</VolunteerId>
-    <CallId>1002</CallId>
-    <StartTreatment>2025-07-23T16:24:16</StartTreatment>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1011</Id>
     <VolunteerId>200000005</VolunteerId>
     <CallId>1018</CallId>
-    <StartTreatment>2025-06-25T16:53:16</StartTreatment>
-    <EndTreatment>2025-06-25T17:18:16</EndTreatment>
+    <StartTreatment>2025-06-30T16:47:41</StartTreatment>
+    <EndTreatment>2025-06-30T17:12:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -108,8 +94,8 @@
     <Id>1012</Id>
     <VolunteerId>200000005</VolunteerId>
     <CallId>1022</CallId>
-    <StartTreatment>2025-07-19T16:53:16</StartTreatment>
-    <EndTreatment>2025-07-19T17:19:16</EndTreatment>
+    <StartTreatment>2025-07-24T16:47:41</StartTreatment>
+    <EndTreatment>2025-07-24T17:13:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -117,8 +103,8 @@
     <Id>1013</Id>
     <VolunteerId>200000005</VolunteerId>
     <CallId>1023</CallId>
-    <StartTreatment>2025-07-23T06:53:16</StartTreatment>
-    <EndTreatment>2025-07-23T07:20:16</EndTreatment>
+    <StartTreatment>2025-07-28T06:47:41</StartTreatment>
+    <EndTreatment>2025-07-28T07:14:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -126,24 +112,17 @@
     <Id>1014</Id>
     <VolunteerId>200000006</VolunteerId>
     <CallId>1024</CallId>
-    <StartTreatment>2025-06-19T16:54:16</StartTreatment>
-    <EndTreatment>2025-06-19T17:20:16</EndTreatment>
+    <StartTreatment>2025-06-24T16:48:41</StartTreatment>
+    <EndTreatment>2025-06-24T17:14:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1015</Id>
-    <VolunteerId>200000006</VolunteerId>
-    <CallId>1007</CallId>
-    <StartTreatment>2025-07-23T16:22:16</StartTreatment>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1016</Id>
     <VolunteerId>200000007</VolunteerId>
     <CallId>1028</CallId>
-    <StartTreatment>2025-07-18T16:55:16</StartTreatment>
-    <EndTreatment>2025-07-18T17:22:16</EndTreatment>
+    <StartTreatment>2025-07-23T16:49:41</StartTreatment>
+    <EndTreatment>2025-07-23T17:16:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -151,8 +130,8 @@
     <Id>1017</Id>
     <VolunteerId>200000007</VolunteerId>
     <CallId>1029</CallId>
-    <StartTreatment>2025-07-23T00:55:16</StartTreatment>
-    <EndTreatment>2025-07-23T01:23:16</EndTreatment>
+    <StartTreatment>2025-07-28T00:49:41</StartTreatment>
+    <EndTreatment>2025-07-28T01:17:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -160,8 +139,8 @@
     <Id>1018</Id>
     <VolunteerId>200000008</VolunteerId>
     <CallId>1030</CallId>
-    <StartTreatment>2025-07-13T16:56:16</StartTreatment>
-    <EndTreatment>2025-07-13T17:24:16</EndTreatment>
+    <StartTreatment>2025-07-18T16:50:41</StartTreatment>
+    <EndTreatment>2025-07-18T17:18:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -169,8 +148,8 @@
     <Id>1019</Id>
     <VolunteerId>200000008</VolunteerId>
     <CallId>1034</CallId>
-    <StartTreatment>2025-07-17T16:56:16</StartTreatment>
-    <EndTreatment>2025-07-17T17:25:16</EndTreatment>
+    <StartTreatment>2025-07-22T16:50:41</StartTreatment>
+    <EndTreatment>2025-07-22T17:19:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -178,24 +157,17 @@
     <Id>1020</Id>
     <VolunteerId>200000008</VolunteerId>
     <CallId>1035</CallId>
-    <StartTreatment>2025-07-22T18:56:16</StartTreatment>
-    <EndTreatment>2025-07-22T19:26:16</EndTreatment>
+    <StartTreatment>2025-07-27T18:50:41</StartTreatment>
+    <EndTreatment>2025-07-27T19:20:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1021</Id>
-    <VolunteerId>200000008</VolunteerId>
-    <CallId>1008</CallId>
-    <StartTreatment>2025-07-23T16:20:16</StartTreatment>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1022</Id>
     <VolunteerId>200000009</VolunteerId>
     <CallId>1036</CallId>
-    <StartTreatment>2025-07-07T16:57:16</StartTreatment>
-    <EndTreatment>2025-07-07T17:26:16</EndTreatment>
+    <StartTreatment>2025-07-12T16:51:41</StartTreatment>
+    <EndTreatment>2025-07-12T17:20:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -203,8 +175,8 @@
     <Id>1023</Id>
     <VolunteerId>200000010</VolunteerId>
     <CallId>1040</CallId>
-    <StartTreatment>2025-07-21T16:48:16</StartTreatment>
-    <EndTreatment>2025-07-21T17:18:16</EndTreatment>
+    <StartTreatment>2025-07-26T16:42:41</StartTreatment>
+    <EndTreatment>2025-07-26T17:12:41</EndTreatment>
     <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -212,24 +184,17 @@
     <Id>1024</Id>
     <VolunteerId>200000010</VolunteerId>
     <CallId>1041</CallId>
-    <StartTreatment>2025-07-23T06:48:16</StartTreatment>
-    <EndTreatment>2025-07-23T07:19:16</EndTreatment>
+    <StartTreatment>2025-07-28T06:42:41</StartTreatment>
+    <EndTreatment>2025-07-28T07:13:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1025</Id>
-    <VolunteerId>200000010</VolunteerId>
-    <CallId>1013</CallId>
-    <StartTreatment>2025-07-23T16:18:16</StartTreatment>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1026</Id>
     <VolunteerId>200000011</VolunteerId>
     <CallId>1042</CallId>
-    <StartTreatment>2025-07-01T16:49:16</StartTreatment>
-    <EndTreatment>2025-07-01T17:20:16</EndTreatment>
+    <StartTreatment>2025-07-06T16:43:41</StartTreatment>
+    <EndTreatment>2025-07-06T17:14:41</EndTreatment>
     <TreatmentType>ExpiredCancel</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -237,8 +202,8 @@
     <Id>1027</Id>
     <VolunteerId>200000011</VolunteerId>
     <CallId>1046</CallId>
-    <StartTreatment>2025-07-20T16:49:16</StartTreatment>
-    <EndTreatment>2025-07-20T17:21:16</EndTreatment>
+    <StartTreatment>2025-07-25T16:43:41</StartTreatment>
+    <EndTreatment>2025-07-25T17:15:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -246,8 +211,8 @@
     <Id>1028</Id>
     <VolunteerId>200000011</VolunteerId>
     <CallId>1047</CallId>
-    <StartTreatment>2025-07-23T00:49:16</StartTreatment>
-    <EndTreatment>2025-07-23T01:22:16</EndTreatment>
+    <StartTreatment>2025-07-28T00:43:41</StartTreatment>
+    <EndTreatment>2025-07-28T01:16:41</EndTreatment>
     <TreatmentType>ManagerCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -255,8 +220,42 @@
     <Id>1029</Id>
     <VolunteerId>200000012</VolunteerId>
     <CallId>1048</CallId>
-    <StartTreatment>2025-06-25T16:50:16</StartTreatment>
-    <EndTreatment>2025-06-25T17:22:16</EndTreatment>
+    <StartTreatment>2025-06-30T16:44:41</StartTreatment>
+    <EndTreatment>2025-06-30T17:16:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1034</Id>
+    <VolunteerId>200000020</VolunteerId>
+    <CallId>1026</CallId>
+    <StartTreatment>2025-07-28T16:02:41</StartTreatment>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1010</Id>
+    <VolunteerId>200000004</VolunteerId>
+    <CallId>1002</CallId>
+    <StartTreatment>2025-07-28T16:18:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1021</Id>
+    <VolunteerId>200000008</VolunteerId>
+    <CallId>1008</CallId>
+    <StartTreatment>2025-07-28T16:14:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1025</Id>
+    <VolunteerId>200000010</VolunteerId>
+    <CallId>1013</CallId>
+    <StartTreatment>2025-07-28T16:12:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
     <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
@@ -264,84 +263,176 @@
     <Id>1030</Id>
     <VolunteerId>200000012</VolunteerId>
     <CallId>1014</CallId>
-    <StartTreatment>2025-07-23T16:16:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1031</Id>
-    <VolunteerId>200000014</VolunteerId>
-    <CallId>1019</CallId>
-    <StartTreatment>2025-07-23T16:14:16</StartTreatment>
+    <StartTreatment>2025-07-28T16:10:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1032</Id>
     <VolunteerId>200000016</VolunteerId>
     <CallId>1020</CallId>
-    <StartTreatment>2025-07-23T16:12:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1033</Id>
-    <VolunteerId>200000018</VolunteerId>
-    <CallId>1025</CallId>
-    <StartTreatment>2025-07-23T16:10:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1034</Id>
-    <VolunteerId>200000020</VolunteerId>
-    <CallId>1026</CallId>
-    <StartTreatment>2025-07-23T16:08:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1035</Id>
-    <VolunteerId>200000022</VolunteerId>
-    <CallId>1031</CallId>
-    <StartTreatment>2025-07-23T16:06:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1036</Id>
-    <VolunteerId>200000024</VolunteerId>
-    <CallId>1032</CallId>
-    <StartTreatment>2025-07-23T16:04:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1037</Id>
-    <VolunteerId>200000026</VolunteerId>
-    <CallId>1037</CallId>
-    <StartTreatment>2025-07-23T16:02:16</StartTreatment>
-    <EndTreatmentTime xsi:nil="true" />
-  </Assignment>
-  <Assignment>
-    <Id>1038</Id>
-    <VolunteerId>200000028</VolunteerId>
-    <CallId>1038</CallId>
-    <StartTreatment>2025-07-23T16:00:16</StartTreatment>
+    <StartTreatment>2025-07-28T16:06:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1039</Id>
     <VolunteerId>200000032</VolunteerId>
     <CallId>1043</CallId>
-    <StartTreatment>2025-07-23T15:56:16</StartTreatment>
+    <StartTreatment>2025-07-28T15:50:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1040</Id>
     <VolunteerId>200000034</VolunteerId>
     <CallId>1044</CallId>
-    <StartTreatment>2025-07-23T15:54:16</StartTreatment>
+    <StartTreatment>2025-07-28T15:48:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
   <Assignment>
     <Id>1041</Id>
     <VolunteerId>200000036</VolunteerId>
     <CallId>1049</CallId>
-    <StartTreatment>2025-07-23T15:52:16</StartTreatment>
+    <StartTreatment>2025-07-28T15:46:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:38:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1015</Id>
+    <VolunteerId>200000006</VolunteerId>
+    <CallId>1007</CallId>
+    <StartTreatment>2025-07-28T16:16:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:39:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1031</Id>
+    <VolunteerId>200000014</VolunteerId>
+    <CallId>1019</CallId>
+    <StartTreatment>2025-07-28T16:08:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:39:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1043</Id>
+    <VolunteerId>200000016</VolunteerId>
+    <CallId>1021</CallId>
+    <StartTreatment>2025-07-28T16:40:41</StartTreatment>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1033</Id>
+    <VolunteerId>200000018</VolunteerId>
+    <CallId>1025</CallId>
+    <StartTreatment>2025-07-28T16:04:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:40:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1036</Id>
+    <VolunteerId>200000024</VolunteerId>
+    <CallId>1032</CallId>
+    <StartTreatment>2025-07-28T15:58:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:40:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1035</Id>
+    <VolunteerId>200000022</VolunteerId>
+    <CallId>1031</CallId>
+    <StartTreatment>2025-07-28T16:00:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:41:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1038</Id>
+    <VolunteerId>200000028</VolunteerId>
+    <CallId>1038</CallId>
+    <StartTreatment>2025-07-28T15:54:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:42:41</EndTreatment>
+    <TreatmentType>Treated</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1044</Id>
+    <VolunteerId>200000032</VolunteerId>
+    <CallId>1033</CallId>
+    <StartTreatment>2025-07-28T16:40:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:43:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1046</Id>
+    <VolunteerId>200000022</VolunteerId>
+    <CallId>1045</CallId>
+    <StartTreatment>2025-07-28T16:42:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:44:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1045</Id>
+    <VolunteerId>200000044</VolunteerId>
+    <CallId>1039</CallId>
+    <StartTreatment>2025-07-28T16:41:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:44:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1048</Id>
+    <VolunteerId>200000044</VolunteerId>
+    <CallId>1003</CallId>
+    <StartTreatment>2025-07-28T16:45:41</StartTreatment>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1037</Id>
+    <VolunteerId>200000026</VolunteerId>
+    <CallId>1037</CallId>
+    <StartTreatment>2025-07-28T15:56:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:46:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1042</Id>
+    <VolunteerId>200000048</VolunteerId>
+    <CallId>1009</CallId>
+    <StartTreatment>2025-07-28T16:39:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:47:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1006</Id>
+    <VolunteerId>200000002</VolunteerId>
+    <CallId>1001</CallId>
+    <StartTreatment>2025-07-28T16:20:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:48:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
+    <EndTreatmentTime xsi:nil="true" />
+  </Assignment>
+  <Assignment>
+    <Id>1047</Id>
+    <VolunteerId>200000008</VolunteerId>
+    <CallId>1027</CallId>
+    <StartTreatment>2025-07-28T16:43:41</StartTreatment>
+    <EndTreatment>2025-07-28T16:50:41</EndTreatment>
+    <TreatmentType>UserCancelled</TreatmentType>
     <EndTreatmentTime xsi:nil="true" />
   </Assignment>
 </ArrayOfAssignment>
