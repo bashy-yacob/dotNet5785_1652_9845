@@ -137,4 +137,3 @@ Flexible Architecture - Easy to extend and maintain
 Data Persistence - Multiple storage options for different needs
 Professional UI - Modern WPF interface with smooth interactions
 Screenshots
-Add your screenshots here
