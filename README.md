@@ -2,7 +2,7 @@
 
 A comprehensive WPF desktop application for managing volunteer organizations. Features smart call assignment, real-time simulation, and efficient volunteer coordination with a modern N-Tier architecture.
 
-## ✨ Features
+## Features
 
 - **Call Management** - Create, view, edit, and delete service calls with detailed information
 - **Volunteer Database** - Complete volunteer profile management and history tracking
@@ -13,7 +13,7 @@ A comprehensive WPF desktop application for managing volunteer organizations. Fe
 - **Modern UI** - Clean, responsive interface following WPF best practices
 - **Observer Pattern** - Event-driven architecture for real-time updates
 
-## 🏗️ Architecture
+## Architecture
 
 Built with **N-Tier Architecture** for clear separation of concerns:
 
@@ -22,19 +22,19 @@ Built with **N-Tier Architecture** for clear separation of concerns:
 - **Data Access Layer (DAL)** - Abstracted data storage with multiple implementations
 - **Factory Pattern** - Dynamic layer selection for flexible architecture
 
-## 💻 Technologies
+## Technologies
 
-- **Language:** C# (.NET 5)
+- **Language:** C# (.NET 8)
 - **UI Framework:** WPF (Windows Presentation Foundation) with XAML
 - **Architecture:** N-Tier, MVVM pattern, Factory & Observer patterns
 - **Data Storage:** XML files or in-memory collections
-- **IDE:** Visual Studio 2019+
+- **IDE:** Visual Studio 2022
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
-- Visual Studio 2019 or later
-- .NET 5 SDK or later
+- Visual Studio 2022 or later
+- .NET 8 SDK or later
 - Windows 10/11
 
 ### Installation
@@ -53,7 +53,7 @@ Built with **N-Tier Architecture** for clear separation of concerns:
 4. **Build and Run**
    - Press `F5` or click the Start button
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 dotNet5785_1652_9845/
@@ -96,7 +96,17 @@ dotNet5785_1652_9845/
 └── README.md
 ```
 
-## 🔑 Key Components
+## Demo Users
+
+The sample data in the `xml` folder includes ready-made users:
+
+| ID (username) | Password | Role |
+|---------------|----------|------|
+| 200000000 | pw200000000 | Manager |
+| 200000001 | pw200000001 | Volunteer |
+| 200000002 | pw200000002 | Volunteer |
+
+## Key Components
 
 | Component | Purpose |
 |-----------|---------|
@@ -107,7 +117,7 @@ dotNet5785_1652_9845/
 | **Search & Filter** | Advanced data filtering capabilities |
 | **Admin Panel** | System administration and configuration |
 
-## ⭐ Highlights
+## Highlights
 
 - **Smart Matching** - Automatic volunteer assignment based on availability and qualifications
 - **Real-time Updates** - Live simulation of system activities with observer pattern
@@ -116,24 +126,11 @@ dotNet5785_1652_9845/
 - **Professional UI** - Modern WPF interface with smooth interactions
 - **Observer Pattern** - Event-driven system for reactive updates
 
-## 👥 Authors
+## Authors
 
-- **Bashy Yacob**
+- **Bashy Klein (Yacob)**
 - **Rivky Rozin**
 
-## 📝 License
+## License
 
 This project is created for educational purposes as part of a software engineering curriculum.
-Key Components
-Main Dashboard - Central hub for calls and volunteers management
-Call Assignment Engine - Intelligent matching algorithm
-Activity Simulator - Real-time system simulation
-Data Management - Flexible storage options (Memory/XML)
-Search & Filter - Advanced data filtering capabilities
-Highlights
-Smart Matching - Automatic volunteer assignment based on availability
-Real-time Updates - Live simulation of system activities
-Flexible Architecture - Easy to extend and maintain
-Data Persistence - Multiple storage options for different needs
-Professional UI - Modern WPF interface with smooth interactions
-Screenshots
